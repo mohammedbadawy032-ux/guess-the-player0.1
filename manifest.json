@@ -1,1 +1,25 @@
-
+{
+  "name": "خمن اللاعب - Guess The Player",
+  "short_name": "خمن اللاعب",
+  "description": "لعبة خمن اللاعب ضد الذكاء الاصطناعي بقاعدة بيانات 100 لاعب، 150 سؤالاً، ومتجر متكامل.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/guess-the-player0.1/",
+  "scope": "/guess-the-player0.1/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#040d1e",
+  "theme_color": "#c8962e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
