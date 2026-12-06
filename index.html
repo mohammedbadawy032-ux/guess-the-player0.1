@@ -2193,5 +2193,14 @@
     // تشغيل التهيئة عند فتح الصفحة
     loadState();
   </script>
+<script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker
+          .register('/guess-the-player0.1/sw.js')
+          .catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>
